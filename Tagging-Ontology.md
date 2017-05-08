@@ -1,3 +1,5 @@
+
+```
 topics:
   remote-sensing:
     subtopics: ['landsat', 'modis', 'lidar', 'naip', 'spectral-remote-sensing']
@@ -19,3 +21,4 @@ topics:
     subtopics: ['literate-expressive-programming', 'functions',  'r-studio',  'automate-science-workflows', 'git', 'markdown'] 
   find-and-manage-data: 
      subtopics: ['data-management', 'find-data', 'metadata']
+```
