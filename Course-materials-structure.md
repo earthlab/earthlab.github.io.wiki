@@ -10,3 +10,9 @@ To ensure a sidebar populates on a course landing page:
 sidebar:
   nav:
 ```
+
+Each course page requires a course slug which populates the correct left hand side bar. 
+
+```
+course: "earth-analytics"
+```
