@@ -12,7 +12,7 @@ topics:
   data-analysis-and-exploration:
     subtopics: ['machine-learning', 'text-mining', 'data-visualization']
   spatial-data-and-gis:
-    subtopics: ['raster-data', 'vector-data', 'coordinate-reference-systems', 'gridding-and-spatial-interpolation']
+    subtopics: ['raster-data', 'vector-data', 'coordinate-reference-systems', 'gridding-and-spatial-interpolation', 'maps']
   time-series:
     subtopics: ['convert-date-time',  'epoch',  'julian-day', 'day-of-year']
   open-science:
