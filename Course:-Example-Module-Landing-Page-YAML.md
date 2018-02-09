@@ -1,4 +1,4 @@
-The YAML header below is for a module that is THIRD in a set of 3 in week 1 of the earth-analytics course. 
+The YAML header below is for a module that is THIRD in a set of 3 in `week 1` of the `earth-analytics` course. 
 
 ```
 ---
