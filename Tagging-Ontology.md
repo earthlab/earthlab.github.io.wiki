@@ -18,7 +18,7 @@ topics:
   open-science:
     subtopics: ['github', 'rmarkdown',  'jupyter-notebooks']
   reproducible-science-and-programming:
-    subtopics: ['literate-expressive-programming', 'functions',  'r-studio',  'automate-science-workflows', 'git', 'markdown'] 
+    subtopics: ['python', 'literate-expressive-programming', 'functions',  'r-studio',  'automate-science-workflows', 'git', 'markdown'] 
   find-and-manage-data: 
      subtopics: ['data-management', 'find-data', 'metadata', 'missing-data-nan', 'apis']
 ```
