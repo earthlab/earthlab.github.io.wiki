@@ -15,10 +15,8 @@ topics:
     subtopics: ['raster-data', 'vector-data', 'coordinate-reference-systems', 'gridding-and-spatial-interpolation', 'maps']
   time-series:
     subtopics: ['convert-date-time',  'epoch',  'julian-day', 'day-of-year']
-  open-science:
-    subtopics: ['github', 'rmarkdown',  'jupyter-notebooks']
   reproducible-science-and-programming:
-    subtopics: ['python', 'literate-expressive-programming', 'functions',  'r-studio',  'automate-science-workflows', 'git', 'markdown'] 
+    subtopics: ['github', 'rmarkdown',  'jupyter-notebooks', 'python', 'literate-expressive-programming', 'functions',  'r-studio',  'automate-science-workflows', 'git', 'markdown'] 
   find-and-manage-data: 
      subtopics: ['data-management', 'find-data', 'metadata', 'missing-data-nan', 'apis']
 ```
