@@ -70,12 +70,18 @@ Regular pencil`<i class="fa fa-pencil" aria-hidden="true"></i>`
 Learning Objective : graduate cap `<i class="fa fa-graduation-cap" aria-hidden="true"></i>`
 
 To highlight code for pushing keyboard keys (example shows ctrl key) use:
-<kbd>ctrl</kbd>
+`<kbd>ctrl</kbd>`
 
 ## Data tips
 
 <div class="notice" markdown="1">
-<i fa fa-star></i>**Data Tip:**
+
+`<i fa fa-star></i>**Data Tip:**`
+
+```
+<i class="fa fa-star"></i> **Data Tip:** text here
+{: .notice--success }
+```
 ### Minimal mistakes
 
 Styles:
