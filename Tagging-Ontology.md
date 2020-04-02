@@ -16,7 +16,10 @@ topics:
   time-series:
     subtopics: ['convert-date-time',  'epoch',  'julian-day', 'day-of-year']
   reproducible-science-and-programming:
-    subtopics: ['github', 'rmarkdown',  'jupyter-notebooks', 'python', 'literate-expressive-programming', 'functions',  'r-studio',  'automate-science-workflows', 'git', 'markdown'] 
+    subtopics: ['github', 'rmarkdown',  'jupyter-notebooks', 'literate-expressive-programming', 'functions',  'r-studio',  'automate-science-workflows', 'git', 'markdown'] 
   find-and-manage-data: 
      subtopics: ['data-management', 'find-data', 'metadata', 'missing-data-nan', 'apis']
+  programming-language:
+     subtopics: ['r', 'python', 'bash']
+
 ```
