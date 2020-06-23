@@ -32,6 +32,10 @@ order: 1
 
 ### Styles
 
+View the minimal mistakes utility classes rendered here: [Minimal Mistakes Overview of Utility Classes](https://mmistakes.github.io/minimal-mistakes/docs/utility-classes/)
+
+*******
+
 HERE is a learning objective box:
 ```
 <div class='notice--success' markdown="1">
